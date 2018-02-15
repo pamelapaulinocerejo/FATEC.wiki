@@ -3,19 +3,19 @@
 ### 1º SEMESTRE
 
 ***
-[[ [IAL] • Algoritmos| [IAL] • Algoritmos]]
+[[ [IAL]    • Algoritmos| [IAL] • Algoritmos]]
 
-[[ [MAT] • Matemática Discreta| [MAT] • Matemática Discreta]]
+[[ [ING]    • Inglês I| [ING] • Inglês I]]
 
-[[ [ADM] • Fundamentos de Administração Geral| [ADM] • Fundamentos de Administração Geral]]
+[[ [IOC]    • Organização de Computadores| [IOC] • Organização de Computadores]]
+
+[[ [MAT]    • Matemática Discreta| [MAT] • Matemática Discreta]]
+
+[[ [ADM]    • Fundamentos de Administração Geral| [ADM] • Fundamentos de Administração Geral]]
 
 [[ [IRC018] • Fundamentos de Redes de Computadores| [IRC018] • Fundamentos de Redes de Computadores]]
 
-[[ [IOC] • Organização de Computadores| [IOC] • Organização de Computadores]]
-
 [[ [IRC104] • Cabeamento Estruturado| [IRC104] • Cabeamento Estruturado]]
-
-[[ [ING] • Inglês I| [ING] • Inglês I]]
 
 [[ [IRC111] • Lab. Desenvolvimento I| [IRC111] • Lab. Desenvolvimento I]]
 
