@@ -1,3 +1,5 @@
+### Introdução ao estudo da Lógica (proposições e conectivos)
+
 ### Exercícios:
 
 **(1)** Se p, q e r são proposições VERDADEIRAS e w, x e y são proposições FALSAS, determine o valor lógico de cada uma das seguintes proposições:
