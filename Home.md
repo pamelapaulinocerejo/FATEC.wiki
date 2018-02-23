@@ -1,4 +1,6 @@
 >Wiki criada para reunir o conteúdo abordado nas aulas do curso de **Redes de Computadores** da **FATEC - Bauru**.
+***
+[Fatec - Bauru EAD](http://fatecbauru.edu.br/eadfatecbauru/)
 
 ### 1º SEMESTRE
 
