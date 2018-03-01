@@ -8,4 +8,5 @@ jean.andreazza@gmail.com
 [TANENBAUM, A. S. Organização Estruturada de Computadores, 5ª Edição. Prentice Hall, 2007.](http://www.youblisher.com/p/670072-Organizacao-Estruturada-de-Computadores-Tanenbaum-5ed/)     
 ***
 ### Aulas
-[Aula 1 - 22/02/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-01---22-02-18)
+[Aula 1 - 22/02/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-01---22-02-18)  
+[Aula 2 - 01/03/18]()  
