@@ -1,4 +1,4 @@
->Wiki criada para reunir o conteúdo abordado nas aulas do curso de **Redes de Computadores** da **FATEC - Bauru**.
+>Wiki criada para reunir o conteúdo abordado nas aulas do curso de **Redes de Computadores** da **FATEC - Bauru** :books:
 ***
 [Fatec - Bauru EAD](http://fatecbauru.edu.br/eadfatecbauru/)
 
