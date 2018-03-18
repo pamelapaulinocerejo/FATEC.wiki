@@ -9,6 +9,6 @@ jean.andreazza@gmail.com
 ***
 ### Aulas
 [Aula 1 - 22/02/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-01---22-02-18)  
-[Aula 2 - 01/03/18]()  
+[Aula 2 - 01/03/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-02-%5BOC%5D-01-03-18)  
 [Aula 3 - 08/03/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-3---008-03-18)  
 [Aula 4 - 15/03/18]()  
