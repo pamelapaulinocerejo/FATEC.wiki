@@ -5,3 +5,4 @@
 [Aula ?? - 02/05/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-%3F---02-05-2018)  
 [Aula ?? - 09/05/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-%3F%3F---09-05-18)  
 [Aula ?? - 16/05/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-%3F%3F---16-05-18)  
+[Aula ?? - 06/06/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-%3F%3F---6-06-18)  
