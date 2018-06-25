@@ -8,5 +8,5 @@
 [Aula 09 - 02/05/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-%3F---02-05-2018)  
 [Aula 10 - 09/05/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-%3F%3F---09-05-18)  
 [Aula 11 - 16/05/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-%3F%3F---16-05-18)  
-[Aula 12 - 23/05/18]()  
+[Aula 12 - 23/05/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-12---23-05-18)  
 [Aula 13 - 06/06/18](https://github.com/pamelapaulinocerejo/FATEC/wiki/Aula-%3F%3F---6-06-18)  
