@@ -29,3 +29,9 @@ Horário|Segunda|Terça|Quarta|Quinta|Sexta
 **10h20**|  IAL  | MAT |IRC018| IOC  | ING
 **13h50**|       |     |      |      |IRC111
 **14h50**|       |     |      |      |IRC111
+
+***
+
+2º SEMESTRE
+
+[[ [
