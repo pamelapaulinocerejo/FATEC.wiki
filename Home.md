@@ -32,6 +32,6 @@ Horário|Segunda|Terça|Quarta|Quinta|Sexta
 
 ***
 
-2º SEMESTRE
+### 2º SEMESTRE
 
 [[ [
