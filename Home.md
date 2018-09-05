@@ -34,4 +34,22 @@ Horário|Segunda|Terça|Quarta|Quinta|Sexta
 
 ### 2º SEMESTRE
 
-[[ [
+[[ [CAL001] • Fundamentos de Cálculo | [CAL001] • Fundamentos de Cálculo ]]  
+
+[[ [MAT] • Matemática Discreta | [MAT] • Matemática Discreta ]]  
+
+[[ [ISO007] • Sistemas Operacionais | [ISO007] • Sistemas Operacionais ]]  
+
+[[ [IOC] • Organização de Computadores | [IOC] • Organização de Computadores ]]  
+
+[[ [ILP108] • Linguaguem de Programação para Ambientes de Rede | [ILP108] • Linguaguem de Programação para Ambientes de Rede ]]  
+
+[[ [IRC121] • Laboratório de Desenvolvimento II | [IRC121] • Laboratório de Desenvolvimento II ]]  
+
+
+Horário|Segunda|Terça|Quarta|Quinta|Sexta
+-------|-------|-----|------|------|-----
+**7h40**|    | MAT | ISO007 | IOC  |ILP108
+**8h30**|    | MAT | ISO007 | IOC  |ILP108
+**9h30**|  CAL  | MAT |ISO007| IOC  |ILP108
+**10h20**|  CAL  | MAT |ISO007| IOC  |ILP108
